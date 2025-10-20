@@ -142,10 +142,7 @@ Tools → Upload Speed: 115200
 
 ---
 
-## 🕹️ Giao diện Web (Tùy chọn)
-<img width="1355" height="691" alt="image" src="https://github.com/user-attachments/assets/4f0a9a53-0108-4b79-aca4-f9fd3de202c4" />
-
-
+## 🕹️ Giao diện Web 
 
 Web hiển thị dữ liệu và cho phép bật/tắt LED trực tiếp từ trình duyệt.
 Khi thay đổi giá trị LED trên web, Firebase cập nhật ngay và ESP32 phản hồi trong thời gian thực.
