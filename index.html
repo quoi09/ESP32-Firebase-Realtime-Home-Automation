@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Học web cơ bản</title>
+        <meta charset="UTF-8">
+        <meta name="description" content="Free Web tutorials">
+        <meta name="keywords" content="HTML, CSS, JavaScript">
+        <meta name="author" content="John Doe">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./style.css">
+        <link rel="stylesheet" href="./switch.css">
+    </head>
+
+    <body>
+    <div class="container">  
+        <h1> Học lập trình Web cơ bản</h1>
+        <p> Nhiệt độ  <span id="nhietdo"> 19</span></p>
+        <p> Độ ẩm  <span id="doam"> 30 </span></p>
+
+        <div class="devices">
+            <div class="dev"> 
+                <img id="den01"src="./pic/den_tat.png">
+                <p>Đèn 01</p>
+                <label class="switch">
+                    <input type="checkbox" id="switch01">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        
+            <div class="dev"> 
+                <img id="den02" src="./pic/den_tat.png">
+                <p>Đèn 02</p>
+                <label class="switch">
+                    <input type="checkbox" id="switch02">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+
+            <div class="dev"> 
+                <img id="den03" src="./pic/den_tat.png">
+                <p>Đèn 03</p>
+                <label class="switch">
+                    <input type="checkbox" id="switch03">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+
+            <div class="dev"> 
+                <img id="den04" src="./pic/den_tat.png">
+                <p>Đèn 04</p>
+                <label class="switch">
+                    <input type="checkbox" id="switch04">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+
+            <div class="dev"> 
+                <img src="./pic/den_tat.png">
+                <p>Đèn 05</p>
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+
+            <div class="dev"> 
+                <img src="./pic/den_tat.png">
+                <p>Đèn 06</p>
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        </div>  
+        
+    </div>
+    <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-database.js"></script>
+        <script src="./control.js"></script> 
+        
+    </body>
+    
+</html>
